@@ -1,4 +1,4 @@
-#Milestones with progress (ex. complete, work in progress, not started)
+# Milestones with progress (ex. complete, work in progress, not started)
 
 - Find a new sponsor/project
 (Complete)
@@ -13,7 +13,7 @@
 - Embed/implement water simulation DEM into the website
 (Not started)
 
-Newest milestones:
+## Newest milestones:
 - History of DEM (Work In-Progress)
 - How to collect data such as people surveying to satellite remote sensing (Work In-Progress)
 - Add more DEM models with different characteristics (Not started)
