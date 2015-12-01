@@ -1,5 +1,6 @@
-# Milestones with progress (ex. complete, work in progress, not started)
+# Milestones & progress (ex. complete, work in progress, not started)
 
+## Main Milestones
 - Find a new sponsor/project
 (Complete)
 - Research how DEMs work and their applications
