@@ -13,3 +13,6 @@
 
 - Site nearing completion with added support of 3D models and some development in the mobile aspect of it.
 
+-Base site complete. 
+
+-Site demo'd in class
