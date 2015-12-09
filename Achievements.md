@@ -13,11 +13,15 @@
 
 - Redesigned website using bootstrap. 
 
-- Website runs on mobile platforms.
-
 - Site nearing completion with added support of 3D models and some development in the mobile aspect of it.
 
 - Base site complete. 
+
+- Sketched out concepts for the rain simulations.
+
+- Started rain simulation demos using Unity.
+
+- Website runs on mobile platforms.
 
 - Site demo'd in class
 
