@@ -16,3 +16,5 @@
 - Base site complete. 
 
 - Site demo'd in class
+
+-Team report finished.
