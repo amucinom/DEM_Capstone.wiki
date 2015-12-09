@@ -12,3 +12,7 @@
 Our Schedules varied significantly so we communicated a lot over email. It worked for our Sponsor as she is a full time professor.
 
 ## Skype:
+- 11/24 Group met to design site on Weebly
+- 11/27 Aldo and Eiji started designing website using bootstrap.
+- 12/01 Started working on team report
+   
