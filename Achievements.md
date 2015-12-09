@@ -11,6 +11,10 @@
 
 - Rough prototype made in Weebly. Ready to be converted to html/css/etc. 
 
+- Redesigned website using bootstrap. 
+
+- Website runs on mobile platforms.
+
 - Site nearing completion with added support of 3D models and some development in the mobile aspect of it.
 
 - Base site complete. 
