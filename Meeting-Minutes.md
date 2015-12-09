@@ -1,13 +1,14 @@
 #Meeting Minutes
 
-Face Meetings:
-11/13 Meet at COOR and discussed final project work and got last approvals. 1Hour
-11/17 Showed examples of work that was to be done and some more ideas. 30Min
-11/24 Had base page up with limited detail and found some models to work with. 30Min
-12/01 Had GitHub page with Bootstrap ready to go including the models. Was working on mobile device. 20Min.
-12/08 Showed where we left off with the project, asked to meet over break. 15Min
+## In-Person Meetings:
 
-EMAIL:
+ - 11/13 Meet at COOR and discussed final project work and got last approvals. 1Hour
+ - 11/17 Showed examples of work that was to be done and some more ideas. 30Min
+ - 11/24 Had base page up with limited detail and found some models to work with. 30Min
+ - 12/01 Had GitHub page with Bootstrap ready to go including the models. Was working on mobile device. 20Min.
+ - 12/08 Showed where we left off with the project, asked to meet over break. 15Min
+
+## Email:
 Our Schedules varied significantly so we communicated a lot over email. It worked for our Sponsor as she is a full time professor.
 
-SKYPE:
+## Skype:
