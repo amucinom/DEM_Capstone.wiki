@@ -17,4 +17,4 @@
 
 - Site demo'd in class
 
--Team report finished.
+- Team Report is finished
